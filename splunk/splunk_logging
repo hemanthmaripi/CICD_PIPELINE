@@ -1,0 +1,4 @@
+#!/bin/bash
+curl -k https://splunk-url:8088/services/collector \
+  -H "Authorization: Splunk YOUR_SPLUNK_TOKEN" \
+  -d '{"event": "Deployment completed", "sourcetype": "jenkins"}'

@@ -1,0 +1,5 @@
+- hosts: eks_nodes
+  become: yes
+  tasks:
+    - name: Deploy application to EKS
+      shell: kubectl apply -f k8s/deployment.yaml

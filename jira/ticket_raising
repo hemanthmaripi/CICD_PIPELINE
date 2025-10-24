@@ -1,0 +1,6 @@
+#!/bin/bash
+curl -u your-user:your-api-token \
+  -X POST \
+  --data '{"fields":{"project":{"key":"PROJ"},"summary":"Pipeline Failure","description":"Build failed at stage X","issuetype":{"name":"Bug"}}}' \
+  -H "Content-Type: application/json" \
+  https://your-domain.atlassian.net/rest/api/2/issue/
